@@ -30,7 +30,7 @@ thành *code object*, `dis.dis()` cho xem **bytecode**, và `py_compile` sinh fi
 `.pyc` trong `__pycache__/`. Đây là bằng chứng "Python vừa biên dịch (ra
 bytecode) vừa thông dịch (chạy bytecode bằng máy ảo PVM)".
 
-## Phần 6 — module & `__main__`
+## Phần 2 — module & `__main__`
 
 ```bash
 cd 06_module
@@ -38,14 +38,14 @@ python utils.py    # khối test trong utils.py CÓ chạy (vì chạy trực ti
 python main.py     # import utils -> khối test KHÔNG chạy, chỉ main() chạy
 ```
 
-## Phần 7 — package ETL
+## Phần 3 — package ETL
 
 ```bash
 cd 07_package
 python main.py     # chạy cả pipeline: extract -> transform -> load
 ```
 
-## Demo Virtual Environment (phần 3 của slide)
+## Phần 4 - Demo Virtual Environment 
 
 ```bash
 python -m venv .venv
@@ -55,7 +55,7 @@ pip freeze > requirements.txt
 deactivate
 ```
 
-## Demo Git (phần 4 của slide)
+## Phần 5 - Demo Git
 
 ```bash
 git init
@@ -65,5 +65,3 @@ git commit -m "Khởi tạo project demo buổi 2"
 git remote add origin <URL>
 git push -u origin main
 ```
-
-> `.gitignore` mẫu đã có sẵn trong thư mục này (bỏ qua `.venv/`, `__pycache__/`, `.env`).
