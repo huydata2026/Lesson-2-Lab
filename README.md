@@ -1,6 +1,6 @@
 # Code demo — Buổi 2 (Python Structure, Venv & Git)
 
-Mỗi phần là một file/thư mục riêng 
+Mỗi phần là một file/thư mục riêng. 
 Tất cả đều chạy được với `python <file>.py`, không cần cài thư viện ngoài.
 
 ## Thứ tự demo
